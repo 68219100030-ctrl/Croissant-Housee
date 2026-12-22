@@ -7,6 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1mOjrM6OghI5MIsP1pqJr50ZpXVKTAYOs
 """
 
+
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile 003.py
 # import streamlit as st
@@ -52,7 +53,7 @@ Original file is located at
 # name = st.text_input("ชื่อผู้ซื้อ")
 # product = st.selectbox(
 #     "เลือกสินค้า",
-#     ["ครัวซองต์", "เค้ก", "คุกกี้"]
+#     ["ครัวซองต์","เค้ก","คุกกี้"]
 # )
 # quantity = st.number_input(
 #     "จำนวนสินค้า",
@@ -66,7 +67,7 @@ Original file is located at
 # total = price * quantity
 # 
 # st.write("ราคาต่อตัว: ",price,"บาท")
-# st.write("จำนวน: ",quantity,"ตัว")
+# st.write("จำนวน: ",quantity,"ชิ้น")
 # st.subheader(f"ยอดรวม{total:,}บาท")
 # st.divider()
 # #การยืนยันคำสั่งซื้อ
